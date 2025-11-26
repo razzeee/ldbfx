@@ -42,4 +42,11 @@
   <releases>
     <release version="1.0.0" date="2022-05-25"/>
   </releases>
+  <keywords>
+    <keyword>mysql manager</keyword>
+    <keyword>db viewer</keyword>
+    <keyword>database explorer</keyword>
+    <keyword>schema editor</keyword>
+    <keyword>database query</keyword>
+  </keywords>
 </component>
